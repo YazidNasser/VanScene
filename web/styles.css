@@ -466,6 +466,8 @@ details.about { interpolate-size: allow-keywords; }
 details.about::details-content { block-size: 0; overflow: hidden; transition: block-size 0.35s var(--ease), content-visibility 0.35s allow-discrete; }
 details.about[open]::details-content { block-size: auto; }
 details.about p { margin-top: 8px; }
+/* The link to This is BC under About: the same small grey text and dividing line as About itself */
+.related { font-size: 0.8125rem; color: var(--muted); border-top: 1px solid var(--line); padding-top: 12px; }
 
 /* ---------------- Shared card pieces ---------------- */
 .place { font-size: 1.25rem; font-weight: 700; letter-spacing: -0.01em; line-height: 1.2; }
